@@ -3,6 +3,13 @@
 Técnico en Computación (E.E.T. N° 2 «Pbro. José María Colombo», Gualeguaychú).
 Trabajos prácticos de bases de datos (SQL Server) y programación en C#.
 
+## Proyecto destacado
+
+**[Biblioteca — C# Windows Forms + SQL Server](biblioteca-csharp-sql/)**:
+aplicación de escritorio para gestionar libros (alta, baja, modificación
+y búsqueda) conectada a SQL Server mediante procedimientos almacenados.
+Trabajo final de Programación III.
+
 ## SQL
 
 | Archivo | Proyecto | Qué muestra |
